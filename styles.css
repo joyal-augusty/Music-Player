@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins",sans-serif;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.music-player{
+    background: #ffe0e5;
+    width: 400px;
+    padding: 25px 35px;
+    text-align: center;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+nav .circle{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    background: #fff;
+    color: #514b86;
+    box-shadow: 0 5px 10px rgba(255, 26, 26, 0.22);
+}
+
+.song-img{
+    width: 220px;
+    height: 220px  ;
+    border-radius: 10%;
+    border: 8px solid #fff;
+    box-shadow: 0 10px 60px rgba(255, 26, 26, 0.22);
+}
+
+.music-player h1{
+    font-size: 20px;
+    font-weight: 400;
+    color: #292929;
+    margin-top: 20px;
+}
+
+.music-player p{
+    font-size: 14px;
+    color: #333;
+}
+
+#progress{
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    background: #28282a;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 40px 0 ;
+}
+
+#prgress::-webkit-slider-thumb{
+    appearance: none;
+    background:#4f5c89;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 8px solid #fff;
+    box-shadow: 0 5px 5px rgba(255, 26, 26, 0.22);
+}
+
+.controls{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.controls div{
+    width: 60px;
+    height: 60px;
+    margin: 20px;
+    background: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #5b5884;
+    box-shadow: 0 10px 20px rgba(225, 26, 26, 0.22);
+    cursor: pointer;
+}
+
+.controls div:nth-child(2){
+    transform: scale(1.5);
+    background: #060606;
+    color: #fff;
+}
+
+
+#progress::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #4f5c89;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  box-shadow: 0 5px 5px rgba(255,26,26,0.22);
+  margin-top: -9px; /* center thumb over track */
+}
+#progress::-moz-range-thumb {
+  background: #4f5c89;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  box-shadow: 0 5px 5px rgba(255,26,26,0.22);
+}
+
+
+/* =========================
+   Responsive media queries
+   Add this at the end of styles.css
+   ========================= */
+
+/* Extra small devices — phones (portrait) */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+    height: auto;
+  }
+
+  .music-player {
+    width: 100%;
+    max-width: 360px;
+    padding: 18px 20px;
+    margin: 0 auto;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  }
+
+  nav .circle {
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 14px;
+  }
+
+  .song-img {
+    width: 180px;
+    height: 180px;
+    border-width: 6px;
+  }
+
+  .music-player h1 {
+    font-size: 18px;
+    margin-top: 14px;
+  }
+
+  .music-player p {
+    font-size: 13px;
+  }
+
+  #progress {
+    height: 6px;
+    margin: 28px 0;
+  }
+
+  #progress::-webkit-slider-thumb,
+  #progress::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-width: 5px;
+    margin-top: -8px;
+  }
+
+  .controls div {
+    width: 52px;
+    height: 52px;
+    margin: 14px;
+  }
+
+  .controls div:nth-child(2) {
+    transform: scale(1.35);
+  }
+}
+
+/* Small / medium devices — phones (landscape) & small tablets */
+@media (min-width: 481px) and (max-width: 767px) {
+  .container {
+    height: auto;
+    padding: 24px;
+  }
+
+  .music-player {
+    width: 92%;
+    max-width: 420px;
+    padding: 22px 26px;
+  }
+
+  nav .circle {
+    width: 38px;
+    height: 38px;
+    line-height: 38px;
+    font-size: 15px;
+  }
+
+  .song-img {
+    width: 200px;
+    height: 200px;
+    border-width: 7px;
+  }
+
+  .music-player h1 { font-size: 19px; }
+  .music-player p { font-size: 13.5px; }
+
+  #progress::-webkit-slider-thumb,
+  #progress::-moz-range-thumb {
+    width: 23px;
+    height: 23px;
+    border-width: 6px;
+    margin-top: -8px;
+  }
+
+  .controls div { width: 56px; height: 56px; margin: 18px; }
+  .controls div:nth-child(2) { transform: scale(1.45); }
+}
+
+/* Tablets / small laptops */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .container {
+    height: 100vh;
+    padding: 30px;
+  }
+
+  .music-player {
+    width: 420px;
+    padding: 24px 30px;
+  }
+
+  nav .circle {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 16px;
+  }
+
+  .song-img {
+    width: 210px;
+    height: 210px;
+    border-width: 8px;
+  }
+
+  .music-player h1 { font-size: 20px; }
+  .music-player p { font-size: 14px; }
+
+  .controls div { width: 58px; height: 58px; margin: 20px; }
+  .controls div:nth-child(2) { transform: scale(1.5); }
+}
+
+/* Laptops and desktops */
+@media (min-width: 1024px) and (max-width: 1365px) {
+  .music-player {
+    width: 440px;
+    padding: 28px 34px;
+  }
+
+  .song-img {
+    width: 220px;
+    height: 220px;
+    border-width: 8px;
+  }
+
+  nav .circle { width: 44px; height: 44px; line-height: 44px; }
+  .controls div { width: 62px; height: 62px; margin: 22px; }
+}
+
+/* Large desktops */
+@media (min-width: 1366px) {
+  .container {
+    padding: 40px;
+  }
+
+  .music-player {
+    width: 480px;
+    padding: 30px 38px;
+  }
+
+  nav .circle { width: 46px; height: 46px; line-height: 46px; }
+  .song-img { width: 240px; height: 240px; border-width: 10px; }
+
+  .music-player h1 { font-size: 22px; }
+  .music-player p { font-size: 15px; }
+
+  #progress { margin: 48px 0; }
+  .controls div { width: 68px; height: 68px; margin: 24px; }
+  .controls div:nth-child(2) { transform: scale(1.6); }
+}
+
+/* Accessibility: increase hit target on very small screens */
+@media (max-width: 420px) {
+  .controls div { min-width: 48px; min-height: 48px; }
+  nav .circle { min-width: 36px; min-height: 36px; }
+}
